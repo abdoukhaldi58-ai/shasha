@@ -1,0 +1,7 @@
+{
+  "appId": "com.shasha.player",
+  "appName": "شاشة",
+  "webDir": "www",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
